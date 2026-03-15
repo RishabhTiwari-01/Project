@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden; /* Desktop scroll rokne ke liye */
+}
+
+#root {
+  width: 100%;
+  max-width: 375px; /* iPhone Width */
+  height: 812px;    /* iPhone Height */
+  background: white;
+  border-radius: 35px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  border: 8px solid #1a1a1a;
+  position: relative;
+  overflow-y: auto; /* Sirf mobile ke andar scroll hoga */
+}
+
+/* Scrollbar chupane ke liye */
+#root::-webkit-scrollbar {
+  display: none;
+}
